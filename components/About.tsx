@@ -55,8 +55,8 @@ export const About = () => {
             </div>
           </div>
 
-          {/* Project cards */}
-          <div className="grid gap-6 md:grid-cols-3">
+          {/* Project cards -- stacked vertically (Dan's preference over a horizontal row) */}
+          <div className="grid gap-6 max-w-3xl mx-auto">
             {projects.map((project) => (
               <Card
                 key={project.href}
